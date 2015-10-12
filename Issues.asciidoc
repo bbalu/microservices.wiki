@@ -1,0 +1,12 @@
+**Dependency management**
+
+**organization culture (change)**
+
+Further Reading:
+
+ [Sam NewMan: Practical implications of microservices](http://www.infoq.com/articles/microservices-practical-tips)
+
+ [Handling microservices in real world, michael-bryzek](http://www.infoq.com/interviews/michael-bryzek-handling-microservices)
+
+ [Failing at microservices](https://rclayton.silvrback.com/failing-at-microservices) 
+
